@@ -10,7 +10,7 @@ ARG NO_AS_A_SERVICE_REF=764062a307c725cb55f56308ee842f5e42529dd1
 RUN git clone https://github.com/hotheadhacker/no-as-a-service.git . && git checkout "$NO_AS_A_SERVICE_REF"
 
 # ---- Runner Stage ----
-FROM public.ecr.aws/docker/library/node:24-alpine@sha256:a0b9bf06e4e6193cf7a0f58816cc935ff8c2a908f81e6f1a95432d679c54fbfd
+FROM public.ecr.aws/docker/library/node:24-alpine@sha256:c20202e30389495313c0525dea9595a486ff2b09dda6bdf40bf95706e2498a54
 
 WORKDIR /app
 COPY --from=builder /app /app
